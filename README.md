@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25430246.svg)](https://doi.org/10.5281/zenodo.25430246)
 
-*Course:* CME434 Geographic Information Systems, Karabük University  
+*Course:* CPE419 Geographic Information Systems, Karabük University  
 *Group members:* Emre Anil (2210213045) · Yasin Mahmut Sarıaslan (2210213015)  
 *Supervisor:* Dr. Öğr. Üyesi Sohaib K. M. Abujayyab  
 *Study area:* Sincan, Ankara (BBOX: 32.23, 39.62, 32.66, 40.15)  
