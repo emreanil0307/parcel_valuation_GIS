@@ -1,0 +1,14 @@
+{
+  "title": "A GIS and ML-Based Land Parcel Valuation System for Decision Support",
+  "upload_type": "software",
+  "description": "CME434 Geographic Information Systems, Karabük University. Land value estimation with GIS features, remote sensing and machine learning, and a decision-support web GIS. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab.",
+  "creators": [
+    {"name": "Anil, Emre", "affiliation": "Karabük University"},
+    {"name": "Sarıaslan, Yasin Mahmut", "affiliation": "Karabük University"}
+  ],
+  "contributors": [
+    {"name": "Abujayyab, Sohaib K. M.", "type": "Supervisor", "affiliation": "Karabük University"}
+  ],
+  "license": "MIT",
+  "keywords": ["GIS", "land valuation", "machine learning", "Google Earth Engine", "Türkiye"]
+}

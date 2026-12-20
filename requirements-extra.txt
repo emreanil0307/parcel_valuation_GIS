@@ -1,0 +1,5 @@
+# only on YOUR computer for data preparation (not needed by the hosted app)
+geopandas>=0.14      # scripts/export_spatial.py  (value_points.gpkg / .shp)
+rasterio>=1.3        # scripts/tif_to_npz.py      (GEE GeoTIFF -> backend rasters)
+requests>=2.31       # scripts/download_osm.py    (OpenStreetMap layers)
+pytest>=8.0

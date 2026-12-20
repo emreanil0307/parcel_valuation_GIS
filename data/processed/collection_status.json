@@ -1,0 +1,16 @@
+{
+ "n_raw": 373,
+ "n_usable": 301,
+ "n_excluded": 72,
+ "n_with_coordinates": 301,
+ "n_ready": 301,
+ "target": 300,
+ "date_min": "2026-05-24",
+ "date_max": "2026-12-15",
+ "by_imar": {
+  "Tarla": 166,
+  "Konut": 115,
+  "Sanayi": 13,
+  "Ticari": 7
+ }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "model_name": "LightGBM",
+    "params": {
+      "subsample": 1.0,
+      "num_leaves": 31,
+      "n_estimators": 600,
+      "min_child_samples": 5,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8
+    },
+    "cv_r2": 0.6427355220631884,
+    "cv_rmse": 2879.3040623674574,
+    "cv_mae": 1612.0195004082918,
+    "n_rows": 301,
+    "block_m": 1500,
+    "n_folds": 5,
+    "version": "v1",
+    "trained_at": "2026-12-19 21:30",
+    "features": [
+      "area_m2",
+      "emsal",
+      "gabari",
+      "tapu_hisseli",
+      "kimden_sahibinden",
+      "imar_Konut",
+      "imar_Ticari",
+      "imar_Sanayi",
+      "imar_Turizm",
+      "imar_Tarla",
+      "ndvi",
+      "ndbi",
+      "mndwi",
+      "ntl",
+      "elevation",
+      "slope",
+      "builtup_share",
+      "builtup_change",
+      "d_center",
+      "d_road",
+      "d_transit",
+      "d_school",
+      "d_hospital",
+      "d_park",
+      "d_water"
+    ]
+  }
+]

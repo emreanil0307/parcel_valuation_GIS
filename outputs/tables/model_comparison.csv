@@ -1,0 +1,5 @@
+model,cv_r2,cv_rmse,cv_mae,r2_fold_mean,r2_fold_std,best_params,trials,"random_cv_r2 (leaky, best only)"
+LightGBM,0.6427355220631884,2879.3040623674574,1612.0195004082918,0.6163825118471562,0.15795289440583046,"{'subsample': 1.0, 'num_leaves': 31, 'n_estimators': 600, 'min_child_samples': 5, 'learning_rate': 0.03, 'colsample_bytree': 0.8}",12,0.5934233709833485
+XGBoost,0.6188430530427305,2974.0244260344502,1614.4460853185963,0.5999649802593405,0.17273102893285794,"{'subsample': 0.7, 'n_estimators': 200, 'min_child_weight': 3, 'max_depth': 6, 'learning_rate': 0.1, 'colsample_bytree': 0.8}",12,
+RandomForest,0.6139254871772979,2993.1479017200745,1603.5781114250735,0.5885817602336807,0.15204662784893166,"{'n_estimators': 500, 'min_samples_leaf': 1, 'max_features': 1.0, 'max_depth': 8}",12,
+Ridge (baseline),0.504735446794343,3390.0900493486433,1822.2630177971953,0.4296269074779689,0.3306218953845308,alpha=3 (not tuned),1,

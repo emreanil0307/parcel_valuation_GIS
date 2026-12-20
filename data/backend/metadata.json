@@ -1,0 +1,5 @@
+{
+  "synthetic": false,
+  "generated": "2026-12-19",
+  "note": "Real Sincan dataset: 301 manually collected listings, OpenStreetMap vector layers (2026-12-19), and Google Earth Engine 30m rasters (Sentinel-2, SRTM, VIIRS, WorldCover, Dynamic World)."
+}

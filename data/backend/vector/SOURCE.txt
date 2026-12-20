@@ -1,0 +1,2 @@
+OpenStreetMap via Overpass API, downloaded 2026-12-19.
+Data (c) OpenStreetMap contributors, ODbL.
