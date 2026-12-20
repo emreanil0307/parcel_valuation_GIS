@@ -6,6 +6,7 @@
 *Group members:* Emre Anil (2210213045) · Yasin Mahmut Sarıaslan (2210213015)  
 *Supervisor:* Dr. Öğr. Üyesi Sohaib K. M. Abujayyab  
 *Study area:* Sincan, Ankara (BBOX: 32.23, 39.62, 32.66, 40.15) 
+
 *Hosted system:* https://sincan-parcel-valuation.streamlit.app/
 
 
