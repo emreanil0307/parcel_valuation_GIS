@@ -1,6 +1,6 @@
 # A GIS and ML-Based Land Parcel Valuation System for Decision Support
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25430246.svg)](https://zenodo.org/records/25450483)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25450483.svg)](https://zenodo.org/records/25450483)
 
 *Course:* CPE419 Geographic Information Systems, Karabük University  
 *Group members:* Emre Anil (2210213045) · Yasin Mahmut Sarıaslan (2210213015)  
