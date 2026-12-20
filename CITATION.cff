@@ -7,7 +7,7 @@ authors:
     given-names: "Emre"
   - family-names: "Sarıaslan"
     given-names: "Yasin Mahmut"
-abstract: "CME434 Geographic Information Systems, Karabük University. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab."
+abstract: "CPE419 Geographic Information Systems, Karabük University. Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab."
 repository-code: "https://github.com/emreanil0307/parcel_valuation_GIS"
 doi: "10.5281/zenodo.25430246"
 license: MIT

@@ -38,7 +38,7 @@ def fetch(statements, mode):
     for url in OVERPASS_ENDPOINTS:
         for attempt in range(2):
             try:
-                r = requests.post(url, data={"data": q}, timeout=120, headers={"User-Agent": "CME434-parcel-valuation/1.0"})
+                r = requests.post(url, data={"data": q}, timeout=120, headers={"User-Agent": "CPE419-parcel-valuation/1.0"})
                 r.raise_for_status()
                 return r.json()["elements"]
             except Exception as exc:

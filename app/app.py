@@ -1,4 +1,4 @@
-"""Streamlit web GIS: land parcel valuation decision-support system (CME434).
+"""Streamlit web GIS: land parcel valuation decision-support system (CPE419).
 Run locally:  streamlit run app/app.py
 All processing (features, prediction, retraining, maps) runs on this backend - no external APIs.
 The online basemap is optional (sidebar checkbox); the system works without it."""
@@ -665,7 +665,7 @@ def page_down(c):
 # ------------------------------------------------------------------------ main
 def main():
     st.sidebar.markdown(f'<div class="side-brand"><div class="sb-title">🗺️ {escape(_("Land Parcel Valuation"))}</div>'
-                        f'<div class="sb-sub">📍 {escape(config.STUDY_AREA_NAME)} · CME434</div></div>', unsafe_allow_html=True)
+                        f'<div class="sb-sub">📍 {escape(config.STUDY_AREA_NAME)} · CPE419</div></div>', unsafe_allow_html=True)
     st.sidebar.radio("Dil / Language", ["tr", "en"], format_func=lambda k: {"tr": "Türkçe", "en": "English"}[k],
                      horizontal=True, key="lang")
     sig = signature()

@@ -5,7 +5,7 @@ ROOT = Path(__file__).resolve().parent
 
 # ----------------------------------------------------------------- identity
 PROJECT_TITLE = "A GIS and ML-Based Land Parcel Valuation System for Decision Support"
-COURSE = "CME434 Geographic Information Systems, Karabük University"
+COURSE = "CPE419 Geographic Information Systems, Karabük University"
 SUPERVISOR = "Dr. Öğr. Üyesi Sohaib K. M. Abujayyab"
 GROUP_MEMBERS = [
     "Emre Anil (No: 2210213045)",

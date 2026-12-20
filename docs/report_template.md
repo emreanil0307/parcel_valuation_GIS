@@ -1,5 +1,5 @@
 # <Project title>
-**CME434 Geographic Information Systems - Karabük University**
+**CPE419 Geographic Information Systems - Karabük University**
 Group members: Emre Anil (2210213045), Yasin Mahmut Sarıaslan (2210213015)
 **Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab**
 GitHub: ... | Zenodo DOI: ... | Hosted system: ...
